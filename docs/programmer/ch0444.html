@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 时代的“上门电工”——代客安装 OpenClaw 与 Claude Code 赚取服务费 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第444章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 444 章</div>
+        <h1>AI 时代的“上门电工”——代客安装 OpenClaw 与 Claude Code 赚取服务费</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：老周的“AI 落地助手”</a></li></ul></details>
+      <p>随着 Anthropic 发布 Claude Code 以及开源社区推出 OpenClaw（原 Moltbot），AI 辅助编程和自主智能体进入了“命令行时代”。然而，配置 Node.js 环境、安装依赖、配置 API Key 对于非技术出身的创业者或中小企业主来说，依然存在极高的门槛。程序员可以通过提供“上门/远程安装+基础培训”的一站式服务，赚取高毛利的辛苦费。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：由于 Claude Code 和 OpenClaw 主要是 CLI（命令行）工具，非程序员用户在安装时常遇到 <code>npm</code> 环境报错、Docker 配置失败、终端代理无法通达等问题。他们急需一套开箱即用的“最强 AI 助手”，但被安装过程阻挡。</li>
+<li><strong>目标人群</strong>：独立开发者（产品经理想转全栈）、跨境电商卖家、初创企业主、以及希望提升工作效率的重度 AI 用户。</li>
+<li><strong>验证手段</strong>：在闲鱼、小红书等平台发布“Claude Code 远程协助安装”、“OpenClaw 智能体部署”等关键词，观察询单量；或在相关技术社群回答安装问题并留存潜在客户。</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>“五合一”全家桶服务方案</strong>：<ol>
+<li><strong>环境配置</strong>：负责终端代理（Clash/V2Ray）配置、Node.js 环境安装、Git 环境搭建。</li>
+<li><strong>工具部署</strong>：手把手安装 Claude Code 和 OpenClaw，确保能够正确连接并调用 API。</li>
+<li><strong>API 托管/代购</strong>：针对没有海外信用卡的用户，提供代购 API 额度服务（赚取手续费）。</li>
+<li><strong>工作流演示</strong>：演示如何用 Claude Code 重写代码、如何用 OpenClaw 监控网页或回复消息。</li>
+<li><strong>售后保障</strong>：提供一个月的远程调试期（如更新版本失败等服务）。</li>
+</ol>
+</li>
+<li><strong>交付方式</strong>：向日葵/ToDesk 远程桌面安装，或在一线城市提供高客单价的“上门部署”。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥0（只需个人技能和稳定的梯子）。</li>
+<li><strong>收益模型</strong>：<ul>
+<li><strong>远程安装包</strong>：¥199 - ¥399/次。</li>
+<li><strong>企业内训包</strong>：¥2,000 - ¥5,000（包含办公自动化工作流搭建）。</li>
+<li><strong>资源代购</strong>：API Key 充值、VPS 租赁分销，额外获利 10%-20%。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：即时回本。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：老客户的“转介绍率”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>单次客单价 (AOV)。</li>
+<li>安装成功率及客户满意度评分。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为本地/线上最靠谱的 AI 工具落地导师。</li>
+<li><strong>KR1</strong>：沉淀一套《Claude Code/OpenClaw 安装与避坑白皮书》。</li>
+<li><strong>KR2</strong>：积累 50 个五星好评的真实成交案例。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>安全性问题</strong>：远程操作前必须提醒客户 API Key 的安全性，不要在公共电脑部署，最好通过配置文件加密。</li>
+<li><strong>配置复杂度</strong>：部分客户的 Windows 环境（如权限问题）极其复杂。建议提前准备好一键脚本或 Docker 镜像以降低交付时长。</li>
+<li><strong>模型消耗</strong>：安装完成后的测试环节，务必提醒客户调用的是付费 API，避免因为演示消耗过多额度产生纠纷。</li>
+</ul>
+<h3 id="s6">模拟实战：老周的“AI 落地助手”</h3>
+<p>老周是一名资深运维，他发现很多外贸公司的老板想用 Claude Code 来写脚本自动化处理订单，但折腾了一天也没装上。</p>
+<ul>
+<li><strong>起步</strong>：老周在闲鱼挂了链接，首单 99 元引流，结果第一天就接了 5 单。</li>
+<li><strong>突破</strong>：他不仅帮装工具，还送了一套自己写的“外贸自动催款邮件脚本”模板。</li>
+<li><strong>结果</strong>：通过工具安装作为切入口，老周成功转型为这些老板的“长期技术顾问”，每个月靠代运维和定制脚本可以多赚一万多元。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0443.html"><span>上一章</span><b>内容工厂的“润色师”——搭建 AI 辅助图文创作工具赚订阅费</b></a>
+  <a class="pg next" href="ch0445.html"><span>下一章</span><b>数字化货代——搭建出海货运代理网站赚取利差与服务费</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0444.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0444.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

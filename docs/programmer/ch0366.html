@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程序员的副业：基于程序化生成与 3D 纹理合成的 AIGC 资产中台 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第366章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 366 章</div>
+        <h1>程序员的副业：基于程序化生成与 3D 纹理合成的 AIGC 资产中台</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 7 节</summary><ul><li class="lv2"><a href="#s1">01. 需求验证与 MVP 策略</a></li><li class="lv2"><a href="#s2">02. 本土化流量实操</a></li><li class="lv2"><a href="#s3">03. 💰 生意账本</a></li><li class="lv3"><a href="#s4">💰 财务测算（预估模型）</a></li><li class="lv2"><a href="#s5">04. 📊 核心指标仪表盘</a></li><li class="lv2"><a href="#s6">05. ⚠️ 避坑指南</a></li><li class="lv2"><a href="#s7">06. 案例模拟</a></li></ul></details>
+      <p>游戏素材不应只是“手工贴图”，架构师的方案是建立一套<strong>无限资产生成 API</strong>。利用程序化生成（Procedural Generation）和 AIGC（如 ComfyUI + ControlNet）批量制造游戏贴图、3D 模型贴图和背景音效，构建游戏开发的“自动化军火库”。</p>
+<h2 id="s1">01. 需求验证与 MVP 策略</h2>
+<ul>
+<li><strong>痛点</strong>：核心痛点是“美术资产贵”和“风格统一难”。独立开发者买不起 ArtStation 上的高价资源包，免费资源又风格迥异，拼凑感强。</li>
+<li><strong>MVP 方案</strong>：<ul>
+<li><strong>不要做</strong>：开发一个类似 Quixel 的 8K 扫描库。</li>
+<li><strong>要做</strong>：开发一个“无缝贴图生成器”。利用 Stable Diffusion 的 Tiling 模式，专门生成游戏地表（草地、石头、瓷砖）的无缝贴图，并自动生成法线（Normal）、粗糙度（Roughness）和置换（Displacement）贴图。</li>
+</ul>
+</li>
+</ul>
+<h2 id="s2">02. 本土化流量实操</h2>
+<ul>
+<li><strong>公域截流</strong>：<ul>
+<li><strong>Unity/Unreal 官方社区</strong>：发布“1000 张无版权 CC0 赛博朋克贴图免费领”，引流到你的生成工具站。</li>
+<li><strong>B站/YouTube</strong>：发布“独立游戏开发 Log：如何用 AI 在 1 小时内搭建一个 3D 城市”教程。</li>
+<li><strong>itch.io</strong>：上传低价资产包 ($1 - $5)，利用平台的流量分发。</li>
+</ul>
+</li>
+<li><strong>私域转化</strong>：<ul>
+<li>提供“风格定制微调”服务，帮游戏工作室训练专门的 LoRA 模型，保证全游戏资产风格统一。</li>
+</ul>
+</li>
+</ul>
+<h2 id="s3">03. 💰 生意账本</h2>
+<h3 id="s4">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥2,000（GPU 服务器）</li>
+<li><strong>单客模型</strong>：<ul>
+<li>收入来源：资产包销售 (¥29/份) + 生成工具订阅 (¥99/月) + 定制训练 (¥5,000/次)</li>
+<li>获客成本 (CAC)：¥0 (社区自然流)</li>
+<li>交付成本：电费。</li>
+<li><strong>单客毛利</strong>：接近 100%。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：卖出 30 份资产包即回本。</li>
+<li><strong>收入天花板</strong>：Unity Asset Store 头部卖家可达 ¥10万/月；工具站流量大后可达 ¥50万+/月。</li>
+</ul>
+<h2 id="s5">04. 📊 核心指标仪表盘</h2>
+<ul>
+<li><strong>北极星指标</strong>：资产下载量（Total Downloads）。</li>
+<li><strong>KPI</strong>：贴图无缝性评分；PBR 材质生成速度。</li>
+<li><strong>OKR</strong>：季度内上架 5 个主流游戏引擎商店（Unity, UE, Godot, Roblox, Cocos）。</li>
+</ul>
+<h2 id="s6">05. ⚠️ 避坑指南</h2>
+<ul>
+<li><strong>版权风险</strong>：确保生成的训练集是干净的，虽然目前 AI 生成图版权归属模糊，但最好声明为 CC0（公共领域）以规避纠纷。</li>
+<li><strong>质量风险</strong>：AI 生成的法线贴图往往不准确，需要用 OpenCV 或专门的算法进行“去光照”和深度估算。</li>
+<li><strong>平台风险</strong>：部分商店（如 Steam）对 AI 资产有标注要求，需如实填写。</li>
+</ul>
+<h2 id="s7">06. 案例模拟</h2>
+<p>程序员<strong>小U</strong> 在做独立游戏，找不到合适的瓦片贴图。
+他写了个 Python 脚本调用 SD API，一晚上生成了 1 万张各种风格的瓦片。
+他自己用不完，就打包挂在 Unity Asset Store 上卖，$5 一份。
+没想到因为风格独特（像素复古风），被一个爆款游戏制作组买去用了。
+小U 趁热打铁，推出了“一键生成像素风全家桶”工具，每月被动收入 $3,000。</p>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0365.html"><span>上一章</span><b>程序员的副业：基于实时动捕与 AI 驱动的“虚拟偶像 OS”</b></a>
+  <a class="pg next" href="ch0367.html"><span>下一章</span><b>程序员的副业：基于 SBT（灵魂绑定代币）与品牌门禁的数字忠诚度系统</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0366.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0366.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

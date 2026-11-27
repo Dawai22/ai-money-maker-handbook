@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程序员的副业：基于多模态摘要与自动化切片的 B2B 视频中台 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第362章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 362 章</div>
+        <h1>程序员的副业：基于多模态摘要与自动化切片的 B2B 视频中台</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 7 节</summary><ul><li class="lv2"><a href="#s1">01. 需求验证与 MVP 策略</a></li><li class="lv2"><a href="#s2">02. 本土化流量实操</a></li><li class="lv2"><a href="#s3">03. 💰 生意账本</a></li><li class="lv3"><a href="#s4">💰 财务测算（预估模型）</a></li><li class="lv2"><a href="#s5">04. 📊 核心指标仪表盘</a></li><li class="lv2"><a href="#s6">05. ⚠️ 避坑指南</a></li><li class="lv2"><a href="#s7">06. 案例模拟</a></li></ul></details>
+      <p>企业视频不应只是“沉睡的库存”，架构师的方案是建立一套<strong>视频内容资产化（Video-to-Asset）工厂</strong>。利用多模态大模型（Video-LLM）理解演讲、培训、会议视频，自动提取金句、生成字幕、甚至重组为短视频分发，构建 B2B 内容营销的“自动切菜机”。</p>
+<h2 id="s1">01. 需求验证与 MVP 策略</h2>
+<ul>
+<li><strong>痛点</strong>：核心痛点是“素材浪费”和“剪辑太贵”。企业办一场大会几百万，录像几百 G 放在硬盘里吃灰。想剪辑成抖音短视频，外包报价 ¥1,000/分钟。</li>
+<li><strong>MVP 方案</strong>：<ul>
+<li><strong>不要做</strong>：开发一个全功能的云端非编系统。</li>
+<li><strong>要做</strong>：开发一个 Python 脚本工具链。<ol>
+<li>Whisper 提取全文字幕。</li>
+<li>LLM 分析文本，提取“高能片段”时间戳。</li>
+<li>FFmpeg 根据时间戳自动裁剪并压制竖屏。</li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="s2">02. 本土化流量实操</h2>
+<ul>
+<li><strong>公域截流</strong>：<ul>
+<li><strong>LinkedIn/脉脉</strong>：发布“CEO 演讲实录：如何用 AI 把 1 小时废话变成 3 条爆款视频”案例。</li>
+<li><strong>活动主办方社群</strong>：联系 TEDx、行业峰会组织者，提供“免费试剪 1 条”服务。</li>
+<li><strong>B站</strong>：上传“乔布斯发布会 - AI 速览版”，展示精准的自动摘要能力。</li>
+</ul>
+</li>
+<li><strong>私域转化</strong>：<ul>
+<li>建立“企业内容中台”SaaS 试用，企业上传视频，自动吐出 10 条带字幕、带标题的抖音推流素材。</li>
+</ul>
+</li>
+</ul>
+<h2 id="s3">03. 💰 生意账本</h2>
+<h3 id="s4">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥2,000（GPU 服务器用于跑 Whisper Large 模型）</li>
+<li><strong>单客模型</strong>：<ul>
+<li>收入来源：按时长计费 (¥20/分钟) + SaaS 订阅 (¥2,999/年)</li>
+<li>获客成本 (CAC)：¥300（BD 成本）</li>
+<li>交付成本：算力成本约 ¥0.5/分钟。</li>
+<li><strong>单客毛利</strong>：处理一场 4 小时的峰会，收入 ¥4,800，成本 ¥120。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：承接 1 单中型会议即回本。</li>
+<li><strong>收入天花板</strong>：个人接单可达 ¥3万/月；SaaS 化后可达 ¥50万+/月。</li>
+</ul>
+<h2 id="s5">04. 📊 核心指标仪表盘</h2>
+<ul>
+<li><strong>北极星指标</strong>：切片视频的全网播放量（Total Views of Clips）。</li>
+<li><strong>KPI</strong>：Clip 采纳率（客户觉得剪得准不准）；处理实时性（能否直播结束即出片）。</li>
+<li><strong>OKR</strong>：季度内优化 Prompt，让“金句提取”准确率达到 80%。</li>
+</ul>
+<h2 id="s6">05. ⚠️ 避坑指南</h2>
+<ul>
+<li><strong>版权风险</strong>：确保客户拥有原视频的版权，合同中明确免责。</li>
+<li><strong>肖像权风险</strong>：B2B 视频涉及多位嘉宾，需确认所有嘉宾均已授权。</li>
+<li><strong>技术风险</strong>：多说话人识别（Speaker Diarization）目前容易出错，需提供人工校对界面。</li>
+</ul>
+<h2 id="s7">06. 案例模拟</h2>
+<p>程序员<strong>小Q</strong> 公司经常开全员大会，老板讲得口干舌躁，员工没记住几句。
+他写了个工具，把老板的视频扔进去，自动生成了“老板金句 Top 10”短视频，发到公司大群。
+HRD 看了很兴奋，让他把这个不仅用于内部，还用来剪辑校招宣讲视频。
+小Q 后来把这个工具独立出来，专门服务那些喜欢做个人 IP 的传统老板，每条视频收 ¥200，机器自动剪，轻松月入过万。</p>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0361.html"><span>上一章</span><b>程序员的副业：基于 IoT 融合与动态定价 RL 的酒店体验 OS</b></a>
+  <a class="pg next" href="ch0363.html"><span>下一章</span><b>程序员的副业：基于程序化创意优化（DCO）与 AI 广告服的智能投放中台</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0362.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0362.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

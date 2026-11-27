@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 漫剧流水线——从提示词到流量变现的“自动分镜师” · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第428章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 428 章</div>
+        <h1>AI 漫剧流水线——从提示词到流量变现的“自动分镜师”</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：老王的“代码江湖”</a></li></ul></details>
+      <p>AI 漫剧（AI Comics/Dramas）是目前短视频平台的超级风口。通过 AI 生成高度一致的角色，配合跌宕起伏的网文剧本，程序员可以利用脚本自动化流程，甚至不需要画笔就能批量产出具备电影感的视觉内容。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：传统漫画制作周期长、成本高；普通短视频创作者缺乏绘画和视觉表达能力；网文读者渴望更直观的互动体验。</li>
+<li><strong>目标人群</strong>：网文爱好者、漫改短视频受众、寻求低成本宣发内容的企业。</li>
+<li><strong>验证手段</strong>：在抖音或小红书发布 3-5 个由 AI 生成的剧情片段（如“重生之我是架构师”），观察点赞、收藏及催更评论。</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>极致自动化</strong>：程序员的核心优势在于“管线 (Pipeline)”化生产。</li>
+<li><strong>产品化生产方案</strong>：<ol>
+<li><strong>剧本拆解</strong>：使用 ChatGPT/DeepSeek 将爽文剧情自动拆解为详细的“画面描述词 (Prompts)”。</li>
+<li><strong>角色一致性 (Character Consistency)</strong>：利用 Midjourney 的 <code>--cref</code> 参数或 Flux 的 LoRA 训练，确保同一个角色在不同镜头下长相统一。</li>
+<li><strong>批量生图</strong>：编写 Python 脚本调用 API 或 ComfyUI 后端，批量生成分镜图。</li>
+<li><strong>动态化与配音</strong>：使用 Runway/Luma 让静止图动起来，结合异步生成的 AI 配音（如剪映、OpenVoice），最后在剪映中一键合成。</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Python + ComfyUI/Automatic1111 + GPT-4o + 剪映 API。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥300 - ¥800/月（主要用于顶级生图模型订阅及算力租赁）。</li>
+<li><strong>单条模型</strong>：<ul>
+<li><strong>制作时长</strong>：通过自动化工具，单条视频制作时间可缩短至 30 分钟。</li>
+<li><strong>收益来源</strong>：<ul>
+<li>平台流量分成（中视频计划）。</li>
+<li>网文推文转化（按转化人头结算，单价 ¥6-¥10 不等）。</li>
+<li>账号代运营或定制化视频制作（单条报价 ¥200-¥500）。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：跑通第一个爆款视频（通常需 1-2 周持续更新）。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：账号粉丝的“催更率”与“作品完播率”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>作品发布频率（建议每日 1-2 更）。</li>
+<li>外部链接/私域转化率。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：打造一个高粘性的 AI 漫剧垂直矩阵。</li>
+<li><strong>KR1</strong>：建立一套从文本到视频的 80% 自动化处理流程。</li>
+<li><strong>KR2</strong>：单月内产出 3 条以上点赞破万的爆款。</li>
+<li><strong>KR3</strong>：达成与 2 家网文平台的推文合作授权。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>版权陷阱</strong>：确保使用的生图模型支持商用，剧本需获得原作者授权或进行大幅度二次创作。</li>
+<li><strong>查重机制</strong>：由于 AI 风格趋同，单纯通过简单 Prompt 生成的画面容易被平台判定为“低质量同质化”，必须加入独特的视觉滤镜或剪辑节奏。</li>
+<li><strong>逻辑断层</strong>：AI 不懂分镜逻辑，程序员需要介入微调关键帧的衔接。</li>
+</ul>
+<h3 id="s6">模拟实战：老王的“代码江湖”</h3>
+<p>老王是一名后端，他用 AI 制作了一系列“程序员修仙传”漫剧。</p>
+<ul>
+<li><strong>起步</strong>：他手动生成了几张图片拼成视频，效果平平。</li>
+<li><strong>突破</strong>：他写了一个脚本，把代码中的 Bug 抽象成各种“心魔”怪物，并利用 ComfyUI 的 Workflows 实现了画风的高度统一。</li>
+<li><strong>结果</strong>：这种极客风格的漫画在技术圈迅速走红，他通过视频下方的“云算力推荐”和“后端课程推广”，每月的副业收入竟然超过了本职工资的 50%。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0427.html"><span>上一章</span><b>定制咖啡豆订阅与口味画像系统——程序员的“提神算法”</b></a>
+  <a class="pg next" href="ch0429.html"><span>下一章</span><b>机器人产业链的“卖水人”——仿真数据、高精度标注与核心零部件</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0428.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0428.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

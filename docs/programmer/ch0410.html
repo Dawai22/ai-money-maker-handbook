@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极简 A 股行情监控推送站——切入“短线客”的情绪点 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第410章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 410 章</div>
+        <h1>极简 A 股行情监控推送站——切入“短线客”的情绪点</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：小 A 的“涨停先知”</a></li></ul></details>
+      <p>别去做证券 App，那需要卷死。程序员要做的是“行情的异动监听器”：通过脚本监听 5000 只股票的瞬间异动（如：突然的大笔封单、特定板块的集体启动），并第一时间推送到短线客的微信或钉钉里。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：等你看看到东方财富的推送，股票已经涨停了；上班族想盯着某个板块却没法一直看盘。</li>
+<li><strong>目标人群</strong>：上班族股民、短线游资跟风盘、量化初学者。</li>
+<li><strong>验证手段</strong>：在特定的股票论坛发贴：“我是个程序员，我写了个实时监控‘地天板’和‘板块共振’的脚本，有人想进测试群吗？”</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>拒绝过度开发</strong>：不要想做交易功能。</li>
+<li><strong>产品化服务方案</strong>：<ol>
+<li><strong>形态</strong>：微信群机器人或 Telegram 频道。</li>
+<li><strong>核心功能</strong>：<ul>
+<li><strong>异动推送</strong>：某股 1 分钟涨幅超过 3%、千万级大单压顶。</li>
+<li>关键词监听：监听龙虎榜、特定大佬的持仓变动公告并秒级解读。</li>
+<li>自定义预警：用户输入“如果 XXX 跌到某个位置通知我”。</li>
+</ul>
+</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Go (高并发监听) + InfluxDB + 现成数据接口 (如：EasySinaData)。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥1,000（国外 VPS 保证低延迟 + 数据接口费）。</li>
+<li><strong>单客模型</strong>：<ul>
+<li>定价 (Pricing)：基础预警群 ¥99/季度；私人定制预警 ¥499/年。</li>
+<li><strong>单客毛利</strong>：¥80+ (毛利率 &gt; 80%)。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：累积 10 个季度付费用户。</li>
+<li><strong>收入天花板</strong>：由于数据源成本相对固定，规模越大越赚钱，年入 10万+ 纯被动，不需要人工运营。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：推送与真实行情异动之间的“毫秒级时延”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>每日推送的准确率。</li>
+<li>群内用户的活跃留存。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为股民手中最灵敏的“探针”。</li>
+<li><strong>KR1</strong>：实现沪深两市全量个股的二级行情覆盖。</li>
+<li><strong>KR2</strong>：将消息推送到用户端的延迟缩短到 500ms 以内。</li>
+<li><strong>KR3</strong>：积累 1,000 名以上的活跃订阅用户。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>法务风险</strong>：<strong>严禁推荐股票</strong>！仅限数据客观事实（如涨了、跌了、有大单）的推送。</li>
+<li><strong>接口稳定性</strong>：数据源不稳定是最大的雷，建议准备 2-3 套冗余数据源。</li>
+</ul>
+<h3 id="s6">模拟实战：小 A 的“涨停先知”</h3>
+<p>小 A 是个爱炒股的代码猴。</p>
+<ul>
+<li><strong>起步</strong>：他给自己写了个钉钉机器人，一旦某个持仓股有异动就叫他。</li>
+<li><strong>难点</strong>：消息太多干扰很大。</li>
+<li><strong>解决</strong>：他引入了“过滤噪音”逻辑（只有板块中 3 只以上同时异动才算真正异动）。</li>
+<li><strong>结果</strong>：这个逻辑及其好用，帮他避开了多次诱多，他在股民群一分享，瞬间大家都要付费入他的推送群。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0409.html"><span>上一章</span><b>AI 合同审查机器人——中小企业的“数字法务”</b></a>
+  <a class="pg next" href="ch0411.html"><span>下一章</span><b>政策补贴自动匹配系统——科技公司的“资产放大器”</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0410.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0410.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

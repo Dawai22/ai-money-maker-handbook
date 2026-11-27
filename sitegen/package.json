@@ -1,0 +1,13 @@
+{
+  "name": "ammh-sitegen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把仓库里的 Markdown 章节生成为可在线阅读的静态站点（输出到 ../docs）",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.12"
+  }
+}

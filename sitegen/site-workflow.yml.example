@@ -1,0 +1,47 @@
+name: Build reading site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "sitegen/**"
+      - ".github/workflows/site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install deps
+        run: npm ci --omit=dev --no-audit --no-fund
+        working-directory: sitegen
+
+      - name: Build site
+        run: node build.mjs
+        working-directory: sitegen
+
+      - name: Commit generated site
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "站点无变化"
+          else
+            git commit -m "chore(site): 重建阅读站 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

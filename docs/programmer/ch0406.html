@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web3 个人资产看板与合规工具——不再为“乱账”发愁 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第406章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 406 章</div>
+        <h1>Web3 个人资产看板与合规工具——不再为“乱账”发愁</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：小 A 的“链上小记”</a></li></ul></details>
+      <p>Web3 不是骗局，它是新的财税战场。很多币圈老玩家资产散落在 20 个钱包、3 条链上。程序员不要去做各种土狗盘，要做“资产记账员”和“合规纳税辅助工具”。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：用户不知道自己到底在各条链上还有多少钱；面临海外报税或合规结汇时，无法提供清晰的流水证明。</li>
+<li><strong>目标人群</strong>：Web3 资深玩家、跨境电商参与者、数字游民等。</li>
+<li><strong>验证手段</strong>：在 Twitter (X) 寻找那些抱怨 Dex 交互记录太乱的博主，私信他们：“我写了个脚本能导出你所有钱包的清晰损益表报告，要试试吗？”</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>拒绝过度开发</strong>：不要想做自己的交易所。</li>
+<li><strong>产品化服务方案</strong>：<ol>
+<li><strong>资产聚合</strong>：对接 Debank、Zapper 等聚合 API，或自研链上扫描器。</li>
+<li><strong>核心功能</strong>：<ul>
+<li><strong>税务友好型导出</strong>：支持一键导出符合北美/欧洲格式的交易明细。</li>
+<li>资产安全雷达：实时提醒授权风险（哪些币被钓鱼网站无限授权了）。</li>
+<li>空投追踪：自动扫描钱包里未领取的 NFT 或代币。</li>
+</ul>
+</li>
+<li><strong>交付方式</strong>：网页端 SaaS。</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Ethers.js/Web3.js + PostgreSQL + Next.js。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥1,000（国外服务器费用 + 链上数据节点费用）。</li>
+<li><strong>单客模型</strong>：<ul>
+<li>定价 (Pricing)：基础查询免费；合规报税报表导出一份收 ¥199；专业版月费 ¥49。</li>
+<li><strong>单客毛利</strong>：¥150+ (毛利率 &gt; 80%)。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：售出前 10 份高级会员。</li>
+<li><strong>收入天花板</strong>：服务 1 万名长尾 Web3 用户，年入 50万+。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：平台链接的“总钱包余额”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>新链（Layer2）的跟进速度。</li>
+<li>交易导出记录的准确率。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为 Web3 玩家的“CFO”。</li>
+<li><strong>KR1</strong>：覆盖前 10 条主流公链的全部资产类型。</li>
+<li><strong>KR2</strong>：实现交易记录的一键分类（如：Swap, Add Liquidity, Mint）。</li>
+<li><strong>KR3</strong>：与 3 家海外合规报税服务商达成引流协议。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>安全风险</strong>：<strong>严禁触碰私钥</strong>！仅要求用户提供钱包地址（只读权限）。</li>
+<li><strong>数据风险</strong>：链上数据庞大，冷数据存储和实时索引的算力非常昂贵，早期先做窄。</li>
+</ul>
+<h3 id="s6">模拟实战：小 A 的“链上小记”</h3>
+<p>小 A 交互了 50 个空投号，自己全搞混了。</p>
+<ul>
+<li><strong>起步</strong>：他撸了个监控脚本，每天早上发邮件汇总各账号的资产波动。</li>
+<li><strong>难点</strong>：有些小众币的价格抓不到。</li>
+<li><strong>解决</strong>：他对接了多个 DEX 的价格聚合 API，并实现了手动补录功能。</li>
+<li><strong>结果</strong>：他在社群里分享了这个工具，瞬间 100 多个空投党入驻，不仅成了他的种子用户，还帮他测试出了多个漏洞。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0405.html"><span>上一章</span><b>特定游戏挂机/采集脚本——切入“时间即金钱”的市场</b></a>
+  <a class="pg next" href="ch0407.html"><span>下一章</span><b>垂直行业人才情报站——猎头圈的“隐形情报局”</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0406.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0406.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程序员的副业：基于 AI 本地化与自动化字幕管线的 IP 出海中台 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第372章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 372 章</div>
+        <h1>程序员的副业：基于 AI 本地化与自动化字幕管线的 IP 出海中台</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 7 节</summary><ul><li class="lv2"><a href="#s1">01. 需求验证与 MVP 策略</a></li><li class="lv2"><a href="#s2">02. 本土化流量实操</a></li><li class="lv2"><a href="#s3">03. 💰 生意账本</a></li><li class="lv3"><a href="#s4">💰 财务测算（预估模型）</a></li><li class="lv2"><a href="#s5">04. 📊 核心指标仪表盘</a></li><li class="lv2"><a href="#s6">05. ⚠️ 避坑指南</a></li><li class="lv2"><a href="#s7">06. 案例模拟</a></li></ul></details>
+      <p>内容出海不应只是“人工翻译”，架构师的方案是建立一套<strong>工业级的 AI 翻译与配音流水线</strong>。利用 LLM 理解剧情上下文，结合 TTS（语音合成）和 Lip-Sync（口型同步）技术，将国产短剧、网文、动漫快速“变身”为本地化产品，收割全球流量。</p>
+<h2 id="s1">01. 需求验证与 MVP 策略</h2>
+<ul>
+<li><strong>痛点</strong>：核心痛点是“翻译贵”和“工期长”。人工翻译一集短剧要几百块，周期 3 天；AI 机翻又由于它是“直译”，缺乏信达雅，且没有配音。</li>
+<li><strong>MVP 方案</strong>：<ul>
+<li><strong>不要做</strong>：组建一个 100 人的翻译团队。</li>
+<li><strong>要做</strong>：开发一个 Auto-Sub-Dub 工具。<ol>
+<li>Whisper 提取源视频台词。</li>
+<li>GPT-4 进行“剧本级翻译”（提示词：你是 Netflix 字幕组，请用美式俚语翻译）。</li>
+<li>ElevenLabs 生成多角色配音。</li>
+<li>Wav2Lip 调整口型（可选）。</li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="s2">02. 本土化流量实操</h2>
+<ul>
+<li><strong>公域截流</strong>：<ul>
+<li><strong>TikTok/YouTube</strong>：搬运国内爆款短视频（如搞笑、手工、短剧），用工具转成英语/西语/印尼语发布，测试流量。</li>
+<li><strong>Fiverr/Upwork</strong>：挂单提供“Video Localization Service”，直接赚美金。</li>
+<li><strong>跨境电商圈</strong>：宣传“低成本制作多语言产品介绍视频”，吸引亚马逊/独立站卖家。</li>
+</ul>
+</li>
+<li><strong>私域转化</strong>：<ul>
+<li>建立“内容出海实战群”，分享 TikTok 爆款案例，转化 SaaS 工具订阅。</li>
+</ul>
+</li>
+</ul>
+<h2 id="s3">03. 💰 生意账本</h2>
+<h3 id="s4">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥1,000（API 费用）</li>
+<li><strong>单客模型</strong>：<ul>
+<li>收入来源：翻译制作费 (¥50/分钟) + SaaS 订阅 ($29/月) + 流量分成</li>
+<li>获客成本 (CAC)：¥0（内容引流）</li>
+<li>交付成本：API 调用（约 ¥2/分钟）。</li>
+<li><strong>单客毛利</strong>：95% 以上的服务毛利。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：接 1 个 20 分钟的短剧订单即回本。</li>
+<li><strong>收入天花板</strong>：个人做服务商可达 ¥3万/月；做成自动化平台可达 ¥50万+/月。</li>
+</ul>
+<h2 id="s5">04. 📊 核心指标仪表盘</h2>
+<ul>
+<li><strong>北极星指标</strong>：AI 翻译采纳率（无需人工修改的比例）。</li>
+<li><strong>KPI</strong>：每分钟视频处理耗时；多语种支持数量。</li>
+<li><strong>OKR</strong>：季度内优化 Prompt，使“梗”的翻译准确率提升 30%。</li>
+</ul>
+<h2 id="s6">05. ⚠️ 避坑指南</h2>
+<ul>
+<li><strong>文化禁忌</strong>：不同国家有不同的敏感词和宗教禁忌，必须建立“本地化合规词库”进行过滤。</li>
+<li><strong>版权陷阱</strong>：直接搬运他人视频出海涉及侵权，建议做“版权分发代理”或“二创解说”，或者只服务于有版权的客户。</li>
+<li><strong>平台查重</strong>：简单搬运容易被 TikTok 查重，需混剪、镜像、变速、加滤镜等技术手段去重。</li>
+</ul>
+<h2 id="s7">06. 案例模拟</h2>
+<p>程序员<strong>小B</strong> 发现国内的“修驴蹄”解压视频在国外很火，但没人做解说。
+他写了个自动化脚本，下载视频 -&gt; 提取文案 -&gt; GPT 改写成英文解说词 -&gt; 生成配音 -&gt; 合成视频。
+每天在 YouTube Shorts 发布 10 条。
+一个月后，单条视频最高播放量 500 万，广告分成赚了 $2,000。
+后来他把这个流程封装成 SaaS，卖给想做 TikTok 矩阵的公司，赚得更多。</p>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0371.html"><span>上一章</span><b>程序员的副业：基于垂直社交图谱与 Token 化粉丝服务的 ACG 社区 SaaS</b></a>
+  <a class="pg next" href="ch0373.html"><span>下一章</span><b>程序员的副业：Vision Pro 时代的 Spatial Computing 体验开发</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0372.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0372.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

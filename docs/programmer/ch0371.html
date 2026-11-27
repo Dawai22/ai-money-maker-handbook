@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程序员的副业：基于垂直社交图谱与 Token 化粉丝服务的 ACG 社区 SaaS · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第371章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 371 章</div>
+        <h1>程序员的副业：基于垂直社交图谱与 Token 化粉丝服务的 ACG 社区 SaaS</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 7 节</summary><ul><li class="lv2"><a href="#s1">01. 需求验证与 MVP 策略</a></li><li class="lv2"><a href="#s2">02. 本土化流量实操</a></li><li class="lv2"><a href="#s3">03. 💰 生意账本</a></li><li class="lv3"><a href="#s4">💰 财务测算（预估模型）</a></li><li class="lv2"><a href="#s5">04. 📊 核心指标仪表盘</a></li><li class="lv2"><a href="#s6">05. ⚠️ 避坑指南</a></li><li class="lv2"><a href="#s7">06. 案例模拟</a></li></ul></details>
+      <p>ACG 社区不应只是“用爱发电”，架构师的方案是建立一套<strong>可私有化部署的垂直社区中台</strong>。利用 NoSQL 数据库构建灵活的社交图谱（Social Graph），结合 Token 经济模型（积分/NFT）激励 UGC 创作，为不仅限于 ACG 的各类圈子提供“贴吧+Discord”的混合形态。</p>
+<h2 id="s1">01. 需求验证与 MVP 策略</h2>
+<ul>
+<li><strong>痛点</strong>：核心痛点是“公域限流”和“变现单一”。B站/抖音流量越来越贵，且只有头部能赚钱；中腰部创作者和细分圈子（如特摄、娃圈）缺乏专属阵地。</li>
+<li><strong>MVP 方案</strong>：<ul>
+<li><strong>不要做</strong>：开发一个通用的 Bilibili 竞品。</li>
+<li><strong>要做</strong>：开发一个“圈子小程序”SaaS 模板。<ol>
+<li>核心功能：帖子（图文/视频）、会员购、打赏。</li>
+<li>特色功能：基于 Cosplay/绘画作品的“互赞挖矿”机制——用户点赞优质内容消耗体力，作者获得积分，积分可兑换周边。</li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="s2">02. 本土化流量实操</h2>
+<ul>
+<li><strong>公域截流</strong>：<ul>
+<li><strong>微博超话/闲鱼鱼塘</strong>：寻找活跃但松散的组织（如“高达模型交流群”），联系群主：“想不想拥有一个自己的独立 App，数据自己掌握？”</li>
+<li><strong>B站</strong>：发布“如何 0 成本搭建一个二次元小众社区”教程，源码免费，收部署费。</li>
+<li><strong>漫展地推</strong>：给社团摊主发传单，“社团粉丝管理神器，扫码免费试用”。</li>
+</ul>
+</li>
+<li><strong>私域转化</strong>：<ul>
+<li>提供“社区冷启动服务”，帮群主配置好初始内容和机器人，前 100 个种子用户免费。</li>
+</ul>
+</li>
+</ul>
+<h2 id="s3">03. 💰 生意账本</h2>
+<h3 id="s4">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥2,000（服务器 + 小程序认证费）</li>
+<li><strong>单客模型</strong>：<ul>
+<li>收入来源：SaaS 订阅 (¥1,999/年) + 交易抽佣 (1%-2%) + 广告位分发</li>
+<li>获客成本 (CAC)：¥200（BD 群主）</li>
+<li>交付成本：标准化 Docker 部署，极低。</li>
+<li><strong>单客毛利</strong>：订阅纯利，随着社区 GMV 增长，抽佣收入可观。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：卖出 2 套 SaaS 即回本。</li>
+<li><strong>收入天花板</strong>：个人维护 50 个垂直社区可达 ¥5万/月；做成平台级产品可达 ¥100万+/月。</li>
+</ul>
+<h2 id="s5">04. 📊 核心指标仪表盘</h2>
+<ul>
+<li><strong>北极星指标</strong>：社区周活跃用户留存率（Weekly Retention）。</li>
+<li><strong>KPI</strong>：UGC 内容发布量；人均使用时长。</li>
+<li><strong>OKR</strong>：季度内扶持 3 个月活过万的标杆社区（如“JK制服交易圈”）。</li>
+</ul>
+<h2 id="s6">05. ⚠️ 避坑指南</h2>
+<ul>
+<li><strong>内容风控</strong>：UGC 社区最大的雷是色情/暴恐内容，必须接入阿里云/腾讯云的内容安全 API 进行实时过滤。</li>
+<li><strong>资质风险</strong>：运营社区可能需要 ICP 证和文网文，建议初期以“工具”名义运营，或挂靠在有资质的主体下。</li>
+<li><strong>迁移风险</strong>：用户习惯了微信群，要设计极强的利益钩子（如独家资源、积分商城）才能把人拉到 App/小程序。</li>
+</ul>
+<h2 id="s7">06. 案例模拟</h2>
+<p>程序员<strong>小A</strong> 是个胶佬（高达模型爱好者）。
+他嫌弃贴吧广告多，微信群消息由于无法沉淀。
+他写了个“胶友圈”小程序，支持按模型系列（PG/MG/HG）分类，且能记录“堆积进度”。
+因为功能切中痛点，不需要怎么推广，圈子里口口相传，迅速聚集了 2 万硬核玩家。
+他顺势接入了模型店的 CPS 广告，每卖出一个模型抽 5%，月入 ¥1万+，服务器成本仅 ¥200。</p>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0370.html"><span>上一章</span><b>程序员的副业：基于计算机视觉的内容内广告植入（Contextual Ad）中台</b></a>
+  <a class="pg next" href="ch0372.html"><span>下一章</span><b>程序员的副业：基于 AI 本地化与自动化字幕管线的 IP 出海中台</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0371.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0371.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

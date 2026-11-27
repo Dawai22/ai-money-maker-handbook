@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特定游戏挂机/采集脚本——切入“时间即金钱”的市场 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第405章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 405 章</div>
+        <h1>特定游戏挂机/采集脚本——切入“时间即金钱”的市场</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：小 A 的“暗黑矿工”</a></li></ul></details>
+      <p>游戏交易市场太老气了，程序员要提供更有“统治力”的工具：针对特定热门游戏（如：暗黑破坏神、魔兽世界怀旧服、移动端新游）的自动化“后勤”脚本。帮工作室或个人硬核玩家实现收益最大化。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：游戏里枯燥的资源采集、日常任务极其耗费精力；工作室需要大规模自动化来降低人力成本。</li>
+<li><strong>目标人群</strong>：职业“搬砖”工作室、没时间玩但想跟上节奏的硬核玩家。</li>
+<li><strong>验证手段</strong>：去闲鱼搜热门游戏的“资源代练”、“挂机”，看需求热度。在特定的游戏论坛发个“XX 自动化采集思路分享”贴，看私信人数。</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>拒绝过度开发</strong>：不要想做那种全自动的全能挂机，容易被秒封。</li>
+<li><strong>产品化服务方案</strong>：<ol>
+<li><strong>形态</strong>：定制化的本地自动化脚本。</li>
+<li><strong>核心功能</strong>：<ul>
+<li><strong>模拟人工操作</strong>：非内存挂，而是基于图像识别 (OpenCV) 的路径点击。</li>
+<li>异常自动处理：遇到验证码、被杀、掉线自动通知。</li>
+<li>数据监控：实时统计产出物价值并推送至手机。</li>
+</ul>
+</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Python + OpenCV (图像识别) + 按键精灵类引擎 (或底层 HID 模拟)。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥200（基础测试号费）。</li>
+<li><strong>单客模型</strong>：<ul>
+<li>定价 (Pricing)：基础脚本 ¥500-2,000/个；工作室大客户定制包年。</li>
+<li><strong>单客毛利</strong>：¥1,500+ (主要靠技术复制)。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：签下前 2 个付费客户。</li>
+<li><strong>收入天花板</strong>：管理几个工作室客户，月入 1.5-3 万。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：脚本运行的“单次平均无故障时长”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>封号率（极关键）。</li>
+<li>产出物的单小时生产总额。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为特定游戏圈内最稳定的“后勤基座”。</li>
+<li><strong>KR1</strong>：实现具备拟人随机逻辑的点击路径，逃过 90% 的基础风控。</li>
+<li><strong>KR2</strong>：实现故障后的手机微信秒级通知功能。</li>
+<li><strong>KR3</strong>：为 10 个以上的小型搬砖团队提供技术方案。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>法律风险</strong>：严禁侵入游戏服务器内存（属于刑事风险），仅在操作系统层面模拟输入。</li>
+<li><strong>封号风险</strong>：脚本必须频繁更新逻辑，对抗游戏官方的反挂策略。</li>
+</ul>
+<h3 id="s6">模拟实战：小 A 的“暗黑矿工”</h3>
+<p>小 A 是个《暗黑》系列迷，发现这代游戏采集太累。</p>
+<ul>
+<li><strong>起步</strong>：他写了个简单的图色识别脚本。</li>
+<li><strong>难点</strong>：固定路径很快就被系统判定为机器人。</li>
+<li><strong>解决</strong>：他引入了贝塞尔曲线轨迹和随机停顿逻辑，并加上了手机端的实时画面预览。</li>
+<li><strong>结果</strong>：他把这东西卖给了圈里的几个大佬，每个月不仅能白嫖游戏币，还能额外赚回服务器费用。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0404.html"><span>上一章</span><b>小红书达人投放数据雷达——品牌方的“省钱神器”</b></a>
+  <a class="pg next" href="ch0406.html"><span>下一章</span><b>Web3 个人资产看板与合规工具——不再为“乱账”发愁</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0405.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0405.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

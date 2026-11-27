@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游戏攻略与 Tier List 小程序——内容即流量 · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第386章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 386 章</div>
+        <h1>游戏攻略与 Tier List 小程序——内容即流量</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 7 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">3. 本土流量获客 (China Traffic Hacking)</a></li><li class="lv3"><a href="#s4">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s5">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s6">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s7">模拟实战：小 A 的“英雄助手”</a></li></ul></details>
+      <p>游戏发行商烧钱买量，而程序员可以做“流量的搬运工”。通过建立极其专业的游戏 Tier List (阶梯榜) 或者攻略数据库小程序，沉淀特定品类（如：二次元手游、硬核暗黑类）的活跃玩家。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：大平台攻略太碎（百度、B站）；新角色出来，玩家想第一时间知道“强不强”，该怎么配装。</li>
+<li><strong>目标人群</strong>：特定游戏的重度玩家、回流玩家。</li>
+<li><strong>验证手段</strong>：在某款新出的热门游戏贴吧（如《鸣潮》、《崩铁》等）发一个精美的手工 Tier List 长图，结尾说“想要实时更新的、支持一键算分的小工具，私信我”。</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>拒绝过度开发</strong>：不要写游戏论坛。</li>
+<li><strong>产品化服务方案</strong>：<ol>
+<li><strong>核心功能</strong>：<ul>
+<li>角色排行榜（Tier List）：可交互，点击看配装。</li>
+<li><strong>圣遗物/装备评分计算器</strong>：用户输入数值，自动算评分。</li>
+<li>抽卡模拟器（引流神器）。</li>
+</ul>
+</li>
+<li><strong>形态</strong>：微信小程序，极佳的社交分享路径（群里互发）。</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Uniapp + 云数据库。</li>
+</ul>
+<h3 id="s3">3. 本土流量获客 (China Traffic Hacking)</h3>
+<ul>
+<li><strong>公域截流</strong>：<ul>
+<li><strong>小红书/贴吧</strong>：发布“XX 游戏全角色强度榜 V1.2”。</li>
+<li><strong>玩家群</strong>：以“大佬”身份入群，自然地展示攻略小工具。</li>
+</ul>
+</li>
+<li><strong>私域转化</strong>：<ul>
+<li>进小程序必须关注公众号，沉淀个人 IP 粉丝，后期接游戏厂商的推广。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s4">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥0-500（云开发免费配额）。</li>
+<li><strong>单客模型</strong>：<ul>
+<li>定价 (Pricing)：免费使用，靠广告变现 (流量主收益)。</li>
+<li>收益：万次广告点击约 ¥30-100。</li>
+<li><strong>盈利点</strong>：当 DAU 过万时，月入广告费可达 ¥3,000+。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：由于几乎零投入，第一个月即可产生正现金流。</li>
+<li><strong>收入天花板</strong>：顶级游戏工具类小程序，月入可达 5万+（含厂商投放）。</li>
+</ul>
+<h3 id="s5">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：小程序人均日启动次数。</li>
+<li><strong>KPI</strong>：<ul>
+<li>新增订阅用户数。</li>
+<li>单页面停留时长（看攻略的时间）。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为该游戏的“首选助手”。</li>
+<li><strong>KR1</strong>：新角色上线 2 小时内更新攻略和评分。</li>
+<li><strong>KR2</strong>：实现“一键截图分享到朋友圈”的功能，带来 30% 裂变增长。</li>
+<li><strong>KR3</strong>：获取 5 万名精准垂直玩家数据。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s6">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>版权风险</strong>：禁止直接使用官方美术资产进行商用，建议采用“原创同人风格”或“UI 抽象化”。</li>
+<li><strong>维护风险</strong>：游戏版本迭代快，需要保持高强度的内容维护。</li>
+</ul>
+<h3 id="s7">模拟实战：小 A 的“英雄助手”</h3>
+<p>小 A 是个《英雄联盟》手游迷。他写了个简单的“胜率排行”小程序。</p>
+<ul>
+<li><strong>起步</strong>：每天从官网爬取数据并做成美观的排行榜。</li>
+<li><strong>难点</strong>：开始没人用。</li>
+<li><strong>解决</strong>：他在知乎写了 10 篇“各位置英雄深度教学”，并在结尾挂上小程序连接。</li>
+<li><strong>结果</strong>：半年内积累了 20 万粉丝，某手机厂商的新机宣发找到了他做联名推广。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0385.html"><span>上一章</span><b>小说推文视频生成器——为文字注入“视觉生命”</b></a>
+  <a class="pg next" href="ch0387.html"><span>下一章</span><b>短剧出海 AI 本地化工具——助力国产文化“输出”</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0386.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0386.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

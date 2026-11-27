@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮玩溢价监测与二手交易估价——给收藏家的“避雷雷达” · 程序员的副业赚钱宝典</title>
+<meta name="description" content="AI 副业赚钱手册在线阅读版：程序员的副业赚钱宝典">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23b26a1b%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2272%22%20font-size%3D%2258%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%3E%C2%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('ammh-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ammh-fs');if(f){document.documentElement.style.setProperty('--fs',f);}}catch(e){}})();</script>
+</head>
+<body class="is-chapter book-programmer" data-slug="programmer">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn only-mobile" id="drawerBtn" aria-label="目录">☰</button>
+    <a class="brand" href="../index.html"><span class="brand-mark">¥</span><span>AI 副业赚钱手册</span></a>
+    <nav class="crumbs"><a href="index.html">副业宝典</a><em>/</em><span>第416章</span></nav>
+    <div class="tools">
+      <button class="icon-btn" id="fsDown" aria-label="缩小字号">A−</button>
+      <button class="icon-btn" id="fsUp" aria-label="放大字号">A+</button>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <div class="scrim" id="scrim"></div>
+<aside class="side" id="side">
+  <div class="side-head">
+    <a class="side-book" href="index.html"><span>💻</span> 程序员的副业赚钱宝典</a>
+    <input class="toc-filter" id="tocFilter" type="search" placeholder="筛选章节标题…" autocomplete="off">
+  </div>
+  <ol class="toc" id="toc"></ol>
+</aside>
+  <main class="content">
+    <article class="prose">
+      <div class="ch-head">
+        <div class="ch-num">第 416 章</div>
+        <h1>潮玩溢价监测与二手交易估价——给收藏家的“避雷雷达”</h1>
+      </div>
+      <details class="toc-inline"><summary>本文目录 · 6 节</summary><ul><li class="lv3"><a href="#s1">1. 需求验证 (Validation)</a></li><li class="lv3"><a href="#s2">2. 程序员的 MVP 模式</a></li><li class="lv3"><a href="#s3">💰 财务测算（预估模型）</a></li><li class="lv3"><a href="#s4">📈 关键指标 (Metrics)</a></li><li class="lv3"><a href="#s5">⚠️ 避坑指南</a></li><li class="lv3"><a href="#s6">模拟实战：小 A 的“娃咖行情”</a></li></ul></details>
+      <p>潮玩圈（盲盒、手办）和股市一样，溢价波动剧烈。程序员不要去做炒货的，要做“潮玩指数 App”：汇总全网（千岛、咸鱼等）的最新成交数据，告诉玩家哪个 IP 正在崩盘，哪个 IP 正在被资本炒作。</p>
+<h3 id="s1">1. 需求验证 (Validation)</h3>
+<ul>
+<li><strong>痛点</strong>：玩家不知道手里的盲盒隐藏款到底值多少钱；想收某个热门 IP 却不知道现在是不是高位被套。</li>
+<li><strong>目标人群</strong>：盲盒重度玩家（娃妈/娃爸）、潮玩二手倒卖商。</li>
+<li><strong>验证手段</strong>：在小红书发一张你汇总的“本月 Labubu 相关单品价格波动表”，看评论区求链接、求数据的热情。</li>
+</ul>
+<h3 id="s2">2. 程序员的 MVP 模式</h3>
+<ul>
+<li><strong>拒绝过度开发</strong>：不要想做交易功能。</li>
+<li><strong>产品化服务方案</strong>：<ol>
+<li><strong>形态</strong>：微信小程序或网页版行情站。</li>
+<li><strong>核心功能</strong>：<ul>
+<li><strong>全网比价/估价</strong>：输入潮玩名称，AI 自动扫描各平台成交价并给出推荐买/卖价。</li>
+<li>溢价排行：展示哪些单品近期涨幅惊人。</li>
+<li>收藏管家：记录你手中的藏品，实时计算你现在的“身价”。</li>
+</ul>
+</li>
+</ol>
+</li>
+<li><strong>技术栈</strong>：Python (数据抓取) + Pandas (数据分析) + Uniapp。</li>
+</ul>
+<h3 id="s3">💰 财务测算（预估模型）</h3>
+<ul>
+<li><strong>启动成本</strong>：¥500（基础爬虫代理费 + 域名费）。</li>
+<li><strong>单客模型</strong>：<ul>
+<li>定价 (Pricing)：基础行情分析免费；高级预测数据 ¥9.9/月；专业商用版 ¥99/月。</li>
+<li><strong>单客毛利</strong>：¥8+ (毛利率极高，靠量取胜)。</li>
+</ul>
+</li>
+<li><strong>回本周期</strong>：获取首批 100 个种子用户。</li>
+<li><strong>收入天花板</strong>：成为圈内公认的“行情风向标”，月入 1.5万+ 广告费与订阅费。</li>
+</ul>
+<h3 id="s4">📈 关键指标 (Metrics)</h3>
+<ul>
+<li><strong>北极星指标</strong>：用户的“日均价格查询次数”。</li>
+<li><strong>KPI</strong>：<ul>
+<li>估价与实际成交价的偏差率。</li>
+<li>数据库内覆盖的 IP 数量。</li>
+</ul>
+</li>
+<li><strong>OKR</strong>：<ul>
+<li><strong>O</strong>：成为潮玩圈的“大智慧/同花顺”。</li>
+<li><strong>KR1</strong>：收录市场上排名前 100 的潮流艺术 IP 及单品。</li>
+<li><strong>KR2</strong>：实现全平台成交数据的 24 小时实时同步。</li>
+<li><strong>KR3</strong>：获得 3 个以上潮玩大 V 的主动推荐。</li>
+</ul>
+</li>
+</ul>
+<h3 id="s5">⚠️ 避坑指南</h3>
+<ul>
+<li><strong>数据准确性</strong>：二手平台脏数据多（如刷单），需要算法剔除过高和过低的虚假成交。</li>
+<li><strong>版权风险</strong>：仅展示数据和公开图片，严禁将官宣图作为商业卖点或声明归属。</li>
+</ul>
+<h3 id="s6">模拟实战：小 A 的“娃咖行情”</h3>
+<p>小 A 是个潮玩发烧友，经常被黄牛割。</p>
+<ul>
+<li><strong>起步</strong>：他写了个小的爬虫把热门盲盒的咸鱼价格爬了下来。</li>
+<li><strong>难点</strong>：很多商品描述极其模糊（如：只写“出个小红”）。</li>
+<li><strong>解决</strong>：他引入了 LLM 对标题和描述进行语义识别，自动匹配到具体的 IP 编号。</li>
+<li><strong>结果</strong>：他上线了一个名为“XX 行情”的小程序，第一个月就有 5000 多个同好在上面查价，他也顺势开了会员专区。</li>
+</ul>
+
+    </article>
+    <nav class="pager">
+  <a class="pg prev" href="ch0415.html"><span>上一章</span><b>闲置交易自动捡漏机器人——“倒手族”的极速先锋</b></a>
+  <a class="pg next" href="ch0417.html"><span>下一章</span><b>智能养宠计划与健康看板——把猫主子“数字化”</b></a>
+</nav>
+    <p class="src">本页内容来自开源项目 <a href="https://github.com/Dawai22/ai-money-maker-handbook/blob/main/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E5%89%AF%E4%B8%9A%E8%B5%9A%E9%92%B1%E5%AE%9D%E5%85%B8/ch0416.md" target="_blank" rel="noopener">程序员的副业赚钱宝典/ch0416.md</a> · Apache-2.0</p>
+  </main>
+</div>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
